@@ -12,8 +12,12 @@
 *.sln.docstates
 *.csproj.user
 
-# Visual Studio Code local configuration
-.vscode/
+# Visual Studio Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
+!.vscode/tasks.json
 
 # JetBrains Rider
 .idea/
@@ -32,8 +36,8 @@ packages/
 *.snupkg
 
 # Application runtime files
-settings.json
-app.log
+/settings.json
+/app.log
 *.log
 
 # Temporary and backup files

@@ -62,6 +62,18 @@ dotnet build .\AyachiNeneDeskPet.csproj --configuration Release
 bin\Release\net8.0-windows\
 ```
 
+### Visual Studio Code
+
+项目已经包含可提交的 VS Code 工作区配置：
+
+- 安装工作区推荐的官方 **C# Dev Kit** 和 **C#** 扩展。
+- 按 `Ctrl + Shift + B` 执行默认 Debug 构建。
+- 按 `F5` 选择“C#: 调试绫地宁宁桌宠”启动调试。
+- 如果桌宠已经在运行，可以选择“C#: 附加到运行中的桌宠”并选中 `AyachiNeneDeskPet.exe`。
+- 可通过“终端 → 运行任务”执行 Release 构建或清理任务。
+
+开始新的调试会话前，请先通过托盘退出已有桌宠，否则单实例服务会让新启动的调试进程直接退出。
+
 ## 使用方法
 
 ### 系统托盘
@@ -140,7 +152,9 @@ Ctrl + Alt + P
 AyachiNeneDeskPet/
 ├─ Assets/
 │  ├─ Characters/Default/idle.png
-│  └─ Icons/app.ico
+│  └─ Icons/
+│     ├─ app.png
+│     └─ app.ico
 ├─ Models/
 │  └─ PetSettings.cs
 ├─ Services/
