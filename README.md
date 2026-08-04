@@ -1,8 +1,10 @@
+# (缓慢开发中，作者当前正在学习live2d...)
+
 # AyachiNeneDeskPet
 
 **绫地宁宁桌宠**是一个使用 .NET 8 和 WPF 开发的 Windows 透明桌面宠物程序，默认角色为 **AyachiNene（绫地宁宁）**。
 
-当前版本为 **V0.2**。项目保持轻量，不依赖大型桌面 UI 框架。
+当前版本为 **V0.3**。项目保持轻量，不依赖大型桌面 UI 框架。
 
 ## 功能
 
@@ -31,7 +33,19 @@
 - 单实例运行，重复启动时显示已有桌宠
 - 退出时释放托盘图标、全局快捷键和单实例资源
 
-当前版本没有实现动画、气泡、AI 聊天、好感度或番茄钟。
+### V0.3 新增功能
+
+- 透明 PNG 序列帧动画和帧缓存
+- Idle、Blink、Touch、Angry、Drag、Sleep、Wake 状态机
+- 待机时随机眨眼，点击、连续点击和拖拽反馈
+- 点击与拖拽阈值判定、点击冷却和连续点击窗口
+- 不抢焦点、自动消失且跟随角色的唯一气泡窗口
+- `character.json` 角色参数与动画配置
+- `dialogues.json` 可编辑台词和避免连续重复的随机选择
+- 暂停时保留当前帧，恢复时播放 Wake
+- 缺失或损坏资源的日志记录和待机帧回退
+
+当前版本没有实现 AI 聊天、语音识别、Live2D、番茄钟、角色商店或复杂物理效果。
 
 ## 运行环境
 
@@ -151,22 +165,42 @@ Ctrl + Alt + P
 ```text
 AyachiNeneDeskPet/
 ├─ Assets/
-│  ├─ Characters/Default/idle.png
+│  ├─ Characters/AyachiNene/
+│  │  ├─ character.json
+│  │  ├─ dialogues.json
+│  │  ├─ preview.png
+│  │  └─ animations/
+│  │     ├─ idle/
+│  │     ├─ blink/
+│  │     ├─ touch/
+│  │     ├─ angry/
+│  │     ├─ drag/
+│  │     ├─ sleep/
+│  │     └─ wake/
 │  └─ Icons/
 │     ├─ app.png
 │     └─ app.ico
 ├─ Models/
-│  └─ PetSettings.cs
+│  ├─ CharacterConfig.cs
+│  ├─ DialogueConfig.cs
+│  ├─ PetAnimationConfig.cs
+│  ├─ PetSettings.cs
+│  └─ PetState.cs
 ├─ Services/
+│  ├─ AnimationService.cs
 │  ├─ AppLogService.cs
 │  ├─ CharacterAssetService.cs
+│  ├─ DialogueService.cs
 │  ├─ GlobalHotkeyService.cs
+│  ├─ PetStateMachine.cs
 │  ├─ SettingsService.cs
 │  ├─ SingleInstanceService.cs
 │  ├─ TrayService.cs
 │  ├─ WindowInteropService.cs
 │  └─ WindowPlacementService.cs
 ├─ Views/
+│  ├─ BubbleWindow.xaml
+│  ├─ BubbleWindow.xaml.cs
 │  ├─ MainWindow.xaml
 │  └─ MainWindow.xaml.cs
 ├─ App.xaml
@@ -183,6 +217,20 @@ AyachiNeneDeskPet/
 - 全局快捷键使用 Win32 `RegisterHotKey` 和 `UnregisterHotKey`。
 - 单实例使用命名互斥量，并通过命名管道通知现有实例。
 - 设置文件通过临时文件替换方式保存，降低写入中断导致配置损坏的风险。
+- 动画帧按 PNG 文件名排序，并在启动时读入内存；播放期间不会逐帧访问磁盘。
+- `AnimationService` 只创建一个帧计时器；切换状态时先停止旧动画。
+
+## 替换动画帧
+
+进入 `Assets/Characters/AyachiNene/animations/`，在对应状态目录中放入带透明通道的 PNG：
+
+```text
+001.png
+002.png
+003.png
+```
+
+程序按文件名排序播放。建议所有状态使用相同画布尺寸和角色锚点，避免切换时跳动。替换后可在 `character.json` 中调整该状态的 `frameIntervalMilliseconds`、`loop` 和 `nextState`，重新启动程序即可加载新帧。当前仓库每个状态的一张 `001.png` 是可运行的占位帧。
 
 ## 提交前检查
 
