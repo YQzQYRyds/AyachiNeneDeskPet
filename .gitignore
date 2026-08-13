@@ -32,8 +32,12 @@ coverage.*
 
 # NuGet packages and generated packages
 packages/
+node_modules/
 *.nupkg
 *.snupkg
+
+# Project-local Python tooling environment
+.venv/
 
 # Application runtime files
 /settings.json

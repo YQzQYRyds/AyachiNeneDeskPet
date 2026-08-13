@@ -1,0 +1,21 @@
+{
+  "source": "已生成图像 1.png",
+  "comparison_preview": "2026-08-04_variants-comparison.png",
+  "variants": [
+    {
+      "seed": 42,
+      "directory": "2026-08-04_1024",
+      "layer_count": 20
+    },
+    {
+      "seed": 123,
+      "directory": "2026-08-04_seed123_1024",
+      "layer_count": 21
+    },
+    {
+      "seed": 2026,
+      "directory": "2026-08-04_seed2026_1024",
+      "layer_count": 20
+    }
+  ]
+}

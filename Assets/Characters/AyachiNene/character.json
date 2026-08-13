@@ -1,0 +1,54 @@
+{
+  "id": "AyachiNene",
+  "displayName": "绫地宁宁",
+  "defaultWidth": 320,
+  "bubbleOffsetX": 0,
+  "bubbleOffsetY": 24,
+  "clickCooldownMilliseconds": 350,
+  "angryClickThreshold": 4,
+  "angryClickWindowMilliseconds": 1600,
+  "animations": {
+    "idle": {
+      "directory": "animations/idle",
+      "frameIntervalMilliseconds": 33,
+      "loop": true,
+      "nextState": "Idle"
+    },
+    "blink": {
+      "directory": "animations/blink",
+      "frameIntervalMilliseconds": 33,
+      "loop": false,
+      "nextState": "Idle"
+    },
+    "touch": {
+      "directory": "animations/touch",
+      "frameIntervalMilliseconds": 110,
+      "loop": false,
+      "nextState": "Idle"
+    },
+    "angry": {
+      "directory": "animations/angry",
+      "frameIntervalMilliseconds": 120,
+      "loop": false,
+      "nextState": "Idle"
+    },
+    "drag": {
+      "directory": "animations/drag",
+      "frameIntervalMilliseconds": 140,
+      "loop": true,
+      "nextState": "Idle"
+    },
+    "sleep": {
+      "directory": "animations/sleep",
+      "frameIntervalMilliseconds": 240,
+      "loop": true,
+      "nextState": "Sleep"
+    },
+    "wake": {
+      "directory": "animations/wake",
+      "frameIntervalMilliseconds": 120,
+      "loop": false,
+      "nextState": "Idle"
+    }
+  }
+}

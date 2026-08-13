@@ -1,0 +1,335 @@
+{
+  "keyColor": "#ff00ff",
+  "atlases": {
+    "face": {
+      "source": "Assets/Characters/AyachiNene/Live2D/SourceAtlases/face-atlas-magenta.png",
+      "width": 1536,
+      "height": 1024,
+      "cleaned": "face-atlas-clean.png",
+      "components": [
+        {
+          "index": 1,
+          "file": "face-01.png",
+          "left": 96,
+          "top": 41,
+          "right": 591,
+          "bottom": 501,
+          "area": 154199
+        },
+        {
+          "index": 2,
+          "file": "face-02.png",
+          "left": 746,
+          "top": 198,
+          "right": 884,
+          "bottom": 358,
+          "area": 17816
+        },
+        {
+          "index": 3,
+          "file": "face-03.png",
+          "left": 1092,
+          "top": 198,
+          "right": 1229,
+          "bottom": 358,
+          "area": 17771
+        },
+        {
+          "index": 4,
+          "file": "face-04.png",
+          "left": 114,
+          "top": 531,
+          "right": 255,
+          "bottom": 668,
+          "area": 14643
+        },
+        {
+          "index": 5,
+          "file": "face-05.png",
+          "left": 450,
+          "top": 531,
+          "right": 583,
+          "bottom": 667,
+          "area": 14043
+        },
+        {
+          "index": 6,
+          "file": "face-06.png",
+          "left": 739,
+          "top": 531,
+          "right": 897,
+          "bottom": 674,
+          "area": 16984
+        },
+        {
+          "index": 7,
+          "file": "face-07.png",
+          "left": 957,
+          "top": 576,
+          "right": 1108,
+          "bottom": 664,
+          "area": 4467
+        },
+        {
+          "index": 8,
+          "file": "face-08.png",
+          "left": 1274,
+          "top": 576,
+          "right": 1434,
+          "bottom": 664,
+          "area": 4820
+        },
+        {
+          "index": 9,
+          "file": "face-09.png",
+          "left": 132,
+          "top": 738,
+          "right": 265,
+          "bottom": 769,
+          "area": 535
+        },
+        {
+          "index": 10,
+          "file": "face-10.png",
+          "left": 399,
+          "top": 738,
+          "right": 537,
+          "bottom": 769,
+          "area": 549
+        },
+        {
+          "index": 11,
+          "file": "face-11.png",
+          "left": 704,
+          "top": 772,
+          "right": 727,
+          "bottom": 792,
+          "area": 354
+        },
+        {
+          "index": 12,
+          "file": "face-12.png",
+          "left": 970,
+          "top": 848,
+          "right": 1100,
+          "bottom": 937,
+          "area": 9442
+        },
+        {
+          "index": 13,
+          "file": "face-13.png",
+          "left": 1267,
+          "top": 856,
+          "right": 1391,
+          "bottom": 940,
+          "area": 8407
+        },
+        {
+          "index": 14,
+          "file": "face-14.png",
+          "left": 209,
+          "top": 893,
+          "right": 243,
+          "bottom": 924,
+          "area": 854
+        },
+        {
+          "index": 15,
+          "file": "face-15.png",
+          "left": 720,
+          "top": 902,
+          "right": 756,
+          "bottom": 920,
+          "area": 197
+        },
+        {
+          "index": 16,
+          "file": "face-16.png",
+          "left": 446,
+          "top": 903,
+          "right": 515,
+          "bottom": 921,
+          "area": 302
+        }
+      ]
+    },
+    "hair": {
+      "source": "Assets/Characters/AyachiNene/Live2D/SourceAtlases/hair-atlas-magenta.png",
+      "width": 1536,
+      "height": 1024,
+      "cleaned": "hair-atlas-clean.png",
+      "components": [
+        {
+          "index": 1,
+          "file": "hair-01.png",
+          "left": 1047,
+          "top": 93,
+          "right": 1251,
+          "bottom": 208,
+          "area": 3497
+        },
+        {
+          "index": 2,
+          "file": "hair-02.png",
+          "left": 561,
+          "top": 94,
+          "right": 962,
+          "bottom": 387,
+          "area": 79859
+        },
+        {
+          "index": 3,
+          "file": "hair-03.png",
+          "left": 28,
+          "top": 124,
+          "right": 590,
+          "bottom": 892,
+          "area": 275584
+        },
+        {
+          "index": 4,
+          "file": "hair-04.png",
+          "left": 934,
+          "top": 268,
+          "right": 1179,
+          "bottom": 884,
+          "area": 52861
+        },
+        {
+          "index": 5,
+          "file": "hair-05.png",
+          "left": 1263,
+          "top": 268,
+          "right": 1511,
+          "bottom": 891,
+          "area": 53934
+        },
+        {
+          "index": 6,
+          "file": "hair-06.png",
+          "left": 863,
+          "top": 416,
+          "right": 970,
+          "bottom": 664,
+          "area": 14803
+        },
+        {
+          "index": 7,
+          "file": "hair-07.png",
+          "left": 579,
+          "top": 417,
+          "right": 685,
+          "bottom": 673,
+          "area": 15170
+        },
+        {
+          "index": 8,
+          "file": "hair-08.png",
+          "left": 655,
+          "top": 803,
+          "right": 744,
+          "bottom": 900,
+          "area": 4941
+        },
+        {
+          "index": 9,
+          "file": "hair-09.png",
+          "left": 809,
+          "top": 806,
+          "right": 898,
+          "bottom": 901,
+          "area": 4896
+        }
+      ]
+    },
+    "body": {
+      "source": "Assets/Characters/AyachiNene/Live2D/SourceAtlases/body-atlas-magenta.png",
+      "width": 1024,
+      "height": 1536,
+      "cleaned": "body-atlas-clean.png",
+      "components": [
+        {
+          "index": 1,
+          "file": "body-01.png",
+          "left": 282,
+          "top": 97,
+          "right": 672,
+          "bottom": 447,
+          "area": 101675
+        },
+        {
+          "index": 2,
+          "file": "body-02.png",
+          "left": 711,
+          "top": 207,
+          "right": 850,
+          "bottom": 299,
+          "area": 8334
+        },
+        {
+          "index": 3,
+          "file": "body-03.png",
+          "left": 188,
+          "top": 476,
+          "right": 334,
+          "bottom": 731,
+          "area": 18566
+        },
+        {
+          "index": 4,
+          "file": "body-04.png",
+          "left": 647,
+          "top": 476,
+          "right": 790,
+          "bottom": 733,
+          "area": 18619
+        },
+        {
+          "index": 5,
+          "file": "body-05.png",
+          "left": 299,
+          "top": 721,
+          "right": 673,
+          "bottom": 945,
+          "area": 67022
+        },
+        {
+          "index": 6,
+          "file": "body-06.png",
+          "left": 118,
+          "top": 739,
+          "right": 224,
+          "bottom": 889,
+          "area": 8694
+        },
+        {
+          "index": 7,
+          "file": "body-07.png",
+          "left": 754,
+          "top": 741,
+          "right": 850,
+          "bottom": 925,
+          "area": 10153
+        },
+        {
+          "index": 8,
+          "file": "body-08.png",
+          "left": 271,
+          "top": 970,
+          "right": 375,
+          "bottom": 1447,
+          "area": 34693
+        },
+        {
+          "index": 9,
+          "file": "body-09.png",
+          "left": 585,
+          "top": 974,
+          "right": 688,
+          "bottom": 1448,
+          "area": 34414
+        }
+      ]
+    }
+  }
+}

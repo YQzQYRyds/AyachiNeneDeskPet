@@ -1,0 +1,8 @@
+{
+  "quant_mode": "nf4",
+  "peak_vram_gb": 5.348630905151367,
+  "layerdiff_time_s": 358.65854144096375,
+  "marigold_time_s": 15.586724996566772,
+  "psd_time_s": 3.684821367263794,
+  "total_time_s": 540.642261505127
+}

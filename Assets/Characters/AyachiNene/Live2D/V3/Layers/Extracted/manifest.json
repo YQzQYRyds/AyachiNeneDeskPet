@@ -1,0 +1,268 @@
+{
+  "atlases": {
+    "face": {
+      "source": "Assets/Characters/AyachiNene/Live2D/V3/SourceAtlases/face-atlas-green.png",
+      "alphaSource": "Assets/Characters/AyachiNene/Live2D/V3/SourceAtlases/face-atlas-alpha.png",
+      "keyColor": null,
+      "width": 1536,
+      "height": 1024,
+      "cleaned": "face-atlas-clean.png",
+      "components": [
+        {
+          "index": 1,
+          "file": "face-01.png",
+          "left": 129,
+          "top": 41,
+          "right": 630,
+          "bottom": 611,
+          "area": 200310
+        },
+        {
+          "index": 2,
+          "file": "face-02.png",
+          "left": 1188,
+          "top": 212,
+          "right": 1372,
+          "bottom": 380,
+          "area": 23177
+        },
+        {
+          "index": 3,
+          "file": "face-03.png",
+          "left": 787,
+          "top": 213,
+          "right": 970,
+          "bottom": 380,
+          "area": 22850
+        },
+        {
+          "index": 4,
+          "file": "face-04.png",
+          "left": 787,
+          "top": 512,
+          "right": 968,
+          "bottom": 589,
+          "area": 5168
+        },
+        {
+          "index": 5,
+          "file": "face-05.png",
+          "left": 1190,
+          "top": 512,
+          "right": 1371,
+          "bottom": 589,
+          "area": 5194
+        },
+        {
+          "index": 6,
+          "file": "face-06.png",
+          "left": 188,
+          "top": 707,
+          "right": 374,
+          "bottom": 743,
+          "area": 669
+        },
+        {
+          "index": 7,
+          "file": "face-07.png",
+          "left": 547,
+          "top": 707,
+          "right": 732,
+          "bottom": 743,
+          "area": 677
+        },
+        {
+          "index": 8,
+          "file": "face-08.png",
+          "left": 1026,
+          "top": 723,
+          "right": 1059,
+          "bottom": 758,
+          "area": 912
+        },
+        {
+          "index": 9,
+          "file": "face-09.png",
+          "left": 1116,
+          "top": 886,
+          "right": 1179,
+          "bottom": 942,
+          "area": 2898
+        },
+        {
+          "index": 10,
+          "file": "face-10.png",
+          "left": 348,
+          "top": 901,
+          "right": 432,
+          "bottom": 923,
+          "area": 297
+        },
+        {
+          "index": 11,
+          "file": "face-11.png",
+          "left": 741,
+          "top": 902,
+          "right": 796,
+          "bottom": 926,
+          "area": 217
+        }
+      ]
+    },
+    "hair": {
+      "source": "Assets/Characters/AyachiNene/Live2D/V3/SourceAtlases/hair-atlas-green.png",
+      "alphaSource": "Assets/Characters/AyachiNene/Live2D/V3/SourceAtlases/hair-atlas-alpha.png",
+      "keyColor": null,
+      "width": 1672,
+      "height": 941,
+      "cleaned": "hair-atlas-clean.png",
+      "components": [
+        {
+          "index": 1,
+          "file": "hair-01.png",
+          "left": 732,
+          "top": 43,
+          "right": 1105,
+          "bottom": 395,
+          "area": 72770
+        },
+        {
+          "index": 2,
+          "file": "hair-02.png",
+          "left": 62,
+          "top": 45,
+          "right": 668,
+          "bottom": 887,
+          "area": 320281
+        },
+        {
+          "index": 3,
+          "file": "hair-03.png",
+          "left": 1185,
+          "top": 127,
+          "right": 1290,
+          "bottom": 396,
+          "area": 15394
+        },
+        {
+          "index": 4,
+          "file": "hair-04.png",
+          "left": 1451,
+          "top": 129,
+          "right": 1551,
+          "bottom": 390,
+          "area": 14930
+        },
+        {
+          "index": 5,
+          "file": "hair-05.png",
+          "left": 695,
+          "top": 375,
+          "right": 893,
+          "bottom": 900,
+          "area": 30548
+        },
+        {
+          "index": 6,
+          "file": "hair-06.png",
+          "left": 1228,
+          "top": 379,
+          "right": 1420,
+          "bottom": 904,
+          "area": 29730
+        },
+        {
+          "index": 7,
+          "file": "hair-07.png",
+          "left": 970,
+          "top": 541,
+          "right": 1131,
+          "bottom": 641,
+          "area": 2427
+        }
+      ]
+    },
+    "body": {
+      "source": "Assets/Characters/AyachiNene/Live2D/V3/SourceAtlases/body-atlas-green.png",
+      "alphaSource": "Assets/Characters/AyachiNene/Live2D/V3/SourceAtlases/body-atlas-alpha.png",
+      "keyColor": null,
+      "width": 1568,
+      "height": 1003,
+      "cleaned": "body-atlas-clean.png",
+      "components": [
+        {
+          "index": 1,
+          "file": "body-01.png",
+          "left": 142,
+          "top": 26,
+          "right": 478,
+          "bottom": 487,
+          "area": 116765
+        },
+        {
+          "index": 2,
+          "file": "body-02.png",
+          "left": 872,
+          "top": 41,
+          "right": 1031,
+          "bottom": 481,
+          "area": 33632
+        },
+        {
+          "index": 3,
+          "file": "body-03.png",
+          "left": 586,
+          "top": 42,
+          "right": 750,
+          "bottom": 480,
+          "area": 33636
+        },
+        {
+          "index": 4,
+          "file": "body-04.png",
+          "left": 1144,
+          "top": 167,
+          "right": 1222,
+          "bottom": 320,
+          "area": 7494
+        },
+        {
+          "index": 5,
+          "file": "body-05.png",
+          "left": 1358,
+          "top": 169,
+          "right": 1435,
+          "bottom": 325,
+          "area": 7760
+        },
+        {
+          "index": 6,
+          "file": "body-06.png",
+          "left": 1314,
+          "top": 425,
+          "right": 1429,
+          "bottom": 989,
+          "area": 42891
+        },
+        {
+          "index": 7,
+          "file": "body-07.png",
+          "left": 1138,
+          "top": 426,
+          "right": 1252,
+          "bottom": 990,
+          "area": 42295
+        },
+        {
+          "index": 8,
+          "file": "body-08.png",
+          "left": 174,
+          "top": 563,
+          "right": 664,
+          "bottom": 920,
+          "area": 136064
+        }
+      ]
+    }
+  }
+}

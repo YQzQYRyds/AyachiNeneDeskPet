@@ -1,0 +1,49 @@
+{
+  "schema": "see-through-live2d-materials/v1",
+  "source": {
+    "file_name": "已生成图像 1.png",
+    "dimensions": [
+      1024,
+      1536
+    ],
+    "sha256": "64E946090E30CE7A0E6147036E2B0AB432BE50DA01189F864CFE989ECF0FBAE0"
+  },
+  "output": {
+    "canvas_size": [
+      1024,
+      1024
+    ],
+    "psd": "AyachiNene-SeeThrough-1024.psd",
+    "layer_directory": "Layers",
+    "layer_index": "Layers/layer-index.json",
+    "transparent_png_count": 20,
+    "psd_layer_count": 20,
+    "psd_sha256": "A1DA44513529C7D0A19FBA4F56E08214FC7AC4E9038FF5077F2808E439572BC1"
+  },
+  "inference": {
+    "project": "shitagaki-lab/see-through",
+    "repository": "https://github.com/shitagaki-lab/see-through",
+    "commit": "58a1cb11d13f85acec9bbddb8cd4b6487843d4cf",
+    "quant_mode": "nf4",
+    "resolution": 1024,
+    "resolution_depth": 640,
+    "num_inference_steps": 30,
+    "seed": 2026,
+    "cpu_offload": false,
+    "group_offload": false,
+    "peak_vram_gb": 5.343538284301758,
+    "layerdiff_time_seconds": 317.64676213264465,
+    "marigold_time_seconds": 15.741957426071167,
+    "psd_time_seconds": 3.834684371948242,
+    "total_time_seconds": 374.9417552947998,
+    "runtime": "Python 3.12 / torch 2.8.0+cu128 / RTX 5060 Ti"
+  },
+  "qa": {
+    "all_exported_pngs_have_alpha": true,
+    "all_exported_pngs_nonempty": true,
+    "transparent_corners_verified": true,
+    "psd_composite_preview_verified": true,
+    "footwear_layer": "empty_in_model_output; shoes remain in legwear/composite",
+    "rigging_status": "not_rigged_manual_cubism_setup_required"
+  }
+}

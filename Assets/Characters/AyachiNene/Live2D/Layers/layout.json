@@ -1,0 +1,259 @@
+{
+  "canvasWidth": 1024,
+  "canvasHeight": 1536,
+  "layers": [
+    {
+      "name": "BackHair",
+      "source": "hair/hair-03.png",
+      "x": 313,
+      "y": 209,
+      "scale": 0.71,
+      "rotation": 0.0,
+      "visible": true,
+      "width": 399,
+      "height": 545
+    },
+    {
+      "name": "LongHairL",
+      "source": "hair/hair-04.png",
+      "x": 203,
+      "y": 375,
+      "scale": 0.78,
+      "rotation": 0.0,
+      "visible": true,
+      "width": 191,
+      "height": 480
+    },
+    {
+      "name": "LongHairR",
+      "source": "hair/hair-05.png",
+      "x": 632,
+      "y": 375,
+      "scale": 0.78,
+      "rotation": 0.0,
+      "visible": true,
+      "width": 193,
+      "height": 486
+    },
+    {
+      "name": "LegL",
+      "source": "body/body-08.png",
+      "x": 407,
+      "y": 1040,
+      "scale": 0.95,
+      "rotation": 0.0,
+      "visible": true,
+      "width": 99,
+      "height": 453
+    },
+    {
+      "name": "LegR",
+      "source": "body/body-09.png",
+      "x": 520,
+      "y": 1040,
+      "scale": 0.95,
+      "rotation": 0.0,
+      "visible": true,
+      "width": 98,
+      "height": 450
+    },
+    {
+      "name": "Skirt",
+      "source": "body/body-05.png",
+      "x": 325,
+      "y": 900,
+      "scale": 1.0,
+      "rotation": 0.0,
+      "visible": true,
+      "width": 374,
+      "height": 224
+    },
+    {
+      "name": "Torso",
+      "source": "body/body-01.png",
+      "x": 333,
+      "y": 620,
+      "scale": 0.92,
+      "rotation": 0.0,
+      "visible": true,
+      "width": 359,
+      "height": 322
+    },
+    {
+      "name": "HandL",
+      "source": "body/body-06.png",
+      "x": 300,
+      "y": 870,
+      "scale": 0.7,
+      "rotation": -2.0,
+      "visible": true,
+      "width": 78,
+      "height": 109
+    },
+    {
+      "name": "HandR",
+      "source": "body/body-07.png",
+      "x": 668,
+      "y": 869,
+      "scale": 0.68,
+      "rotation": 2.0,
+      "visible": true,
+      "width": 71,
+      "height": 129
+    },
+    {
+      "name": "Face",
+      "source": "face/face-01.png",
+      "x": 325,
+      "y": 299,
+      "scale": 0.76,
+      "rotation": 0.0,
+      "visible": true,
+      "width": 376,
+      "height": 350
+    },
+    {
+      "name": "EyeL",
+      "source": "face/face-04.png",
+      "x": 373,
+      "y": 474,
+      "scale": 0.63,
+      "rotation": 0.0,
+      "visible": true,
+      "width": 89,
+      "height": 86
+    },
+    {
+      "name": "EyeR",
+      "source": "face/face-05.png",
+      "x": 558,
+      "y": 474,
+      "scale": 0.66,
+      "rotation": 0.0,
+      "visible": true,
+      "width": 88,
+      "height": 90
+    },
+    {
+      "name": "EyeClosedL",
+      "source": "face/face-07.png",
+      "x": 372,
+      "y": 487,
+      "scale": 0.6,
+      "rotation": 0.0,
+      "visible": false,
+      "width": 91,
+      "height": 53
+    },
+    {
+      "name": "EyeClosedR",
+      "source": "face/face-08.png",
+      "x": 557,
+      "y": 487,
+      "scale": 0.59,
+      "rotation": 0.0,
+      "visible": false,
+      "width": 94,
+      "height": 52
+    },
+    {
+      "name": "BrowL",
+      "source": "face/face-09.png",
+      "x": 375,
+      "y": 457,
+      "scale": 0.66,
+      "rotation": 0.0,
+      "visible": true,
+      "width": 88,
+      "height": 20
+    },
+    {
+      "name": "BrowR",
+      "source": "face/face-10.png",
+      "x": 554,
+      "y": 457,
+      "scale": 0.66,
+      "rotation": 0.0,
+      "visible": true,
+      "width": 91,
+      "height": 20
+    },
+    {
+      "name": "MouthNeutral",
+      "source": "face/face-14.png",
+      "x": 499,
+      "y": 576,
+      "scale": 0.56,
+      "rotation": 0.0,
+      "visible": true,
+      "width": 19,
+      "height": 17
+    },
+    {
+      "name": "MouthSmile",
+      "source": "face/face-16.png",
+      "x": 486,
+      "y": 576,
+      "scale": 0.56,
+      "rotation": 0.0,
+      "visible": false,
+      "width": 39,
+      "height": 10
+    },
+    {
+      "name": "MouthAngry",
+      "source": "face/face-15.png",
+      "x": 498,
+      "y": 578,
+      "scale": 0.59,
+      "rotation": 0.0,
+      "visible": false,
+      "width": 21,
+      "height": 11
+    },
+    {
+      "name": "SideHairL",
+      "source": "hair/hair-07.png",
+      "x": 310,
+      "y": 414,
+      "scale": 0.8,
+      "rotation": 0.0,
+      "visible": true,
+      "width": 85,
+      "height": 205
+    },
+    {
+      "name": "SideHairR",
+      "source": "hair/hair-06.png",
+      "x": 631,
+      "y": 414,
+      "scale": 0.8,
+      "rotation": 0.0,
+      "visible": true,
+      "width": 86,
+      "height": 198
+    },
+    {
+      "name": "Bangs",
+      "source": "hair/hair-02.png",
+      "x": 342,
+      "y": 213,
+      "scale": 0.85,
+      "rotation": 0.0,
+      "visible": true,
+      "width": 341,
+      "height": 249
+    },
+    {
+      "name": "Ahoge",
+      "source": "hair/hair-01.png",
+      "x": 430,
+      "y": 155,
+      "scale": 0.66,
+      "rotation": 0.0,
+      "visible": true,
+      "width": 135,
+      "height": 76
+    }
+  ]
+}

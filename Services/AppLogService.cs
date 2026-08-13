@@ -21,7 +21,20 @@ public sealed class AppLogService
             ? message
             : $"{message} {exception}";
         Trace.TraceError(details);
+        Write("ERROR", details);
+    }
 
+    public void Warning(string message, Exception? exception = null)
+    {
+        string details = exception is null
+            ? message
+            : $"{message} {exception}";
+        Trace.TraceWarning(details);
+        Write("WARN", details);
+    }
+
+    private void Write(string level, string details)
+    {
         try
         {
             lock (_syncRoot)
@@ -34,7 +47,7 @@ public sealed class AppLogService
 
                 File.AppendAllText(
                     LogFilePath,
-                    $"[{DateTimeOffset.Now:O}] ERROR {details}{Environment.NewLine}",
+                    $"[{DateTimeOffset.Now:O}] {level} {details}{Environment.NewLine}",
                     new UTF8Encoding(encoderShouldEmitUTF8Identifier: false));
             }
         }

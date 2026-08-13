@@ -1,0 +1,28 @@
+<Window x:Class="AyachiNeneDeskPet.Views.BubbleWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="绫地宁宁台词"
+        WindowStyle="None"
+        ResizeMode="NoResize"
+        AllowsTransparency="True"
+        Background="Transparent"
+        ShowActivated="False"
+        ShowInTaskbar="False"
+        Topmost="True"
+        SizeToContent="WidthAndHeight"
+        WindowStartupLocation="Manual"
+        Focusable="False">
+    <Border MaxWidth="280"
+            Padding="14,10"
+            CornerRadius="14"
+            BorderThickness="1"
+            BorderBrush="#80966B86"
+            Background="#F7FFF8FD">
+        <TextBlock x:Name="MessageText"
+                   FontFamily="Microsoft YaHei UI"
+                   FontSize="15"
+                   Foreground="#FF4B3346"
+                   TextWrapping="Wrap"
+                   Focusable="False" />
+    </Border>
+</Window>

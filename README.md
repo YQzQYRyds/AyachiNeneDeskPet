@@ -1,4 +1,4 @@
-# (缓慢开发中，作者当前正在学习live2d...)
+# （持续开发中：当前采用 PNG 序列帧动画）
 
 # AyachiNeneDeskPet
 
@@ -26,7 +26,6 @@
 - 双击托盘图标显示桌宠
 - 暂停及恢复桌宠状态
 - Win32 原生点击穿透
-- 使用 `Ctrl + Alt + P` 切换点击穿透
 - 自动、50%、75%、100%、125%、150% 等比缩放
 - 缩放或显示器变化后自动校正桌宠位置
 - JSON 设置持久化及损坏配置回退
@@ -36,6 +35,7 @@
 ### V0.3 新增功能
 
 - 透明 PNG 序列帧动画和帧缓存
+- 可在托盘或角色右键菜单设置全局快捷键，默认无快捷键
 - Idle、Blink、Touch、Angry、Drag、Sleep、Wake 状态机
 - 待机时随机眨眼，点击、连续点击和拖拽反馈
 - 点击与拖拽阈值判定、点击冷却和连续点击窗口
@@ -45,7 +45,9 @@
 - 暂停时保留当前帧，恢复时播放 Wake
 - 缺失或损坏资源的日志记录和待机帧回退
 
-当前版本没有实现 AI 聊天、语音识别、Live2D、番茄钟、角色商店或复杂物理效果。
+当前版本没有实现 AI 聊天、语音识别、Live2D 运行时、番茄钟、角色商店或复杂物理效果。
+
+当前桌宠的动画方案是 PNG 序列帧：程序不加载 Live2D 模型，而是按照状态目录读取透明 PNG 并在内存中循环或顺序播放。仓库中如果存在 `Assets/Characters/AyachiNene/Live2D/`，它只作为原画/分层素材备份，不会被复制到运行目录，也不会参与运行时加载。
 
 ## 运行环境
 
@@ -101,6 +103,7 @@ bin\Release\net8.0-windows\
 - 开启点击穿透
 - 关闭点击穿透
 - 修改角色缩放
+- 设置全局快捷键（默认无快捷键）
 - 恢复默认位置
 - 退出绫地宁宁桌宠
 
@@ -110,10 +113,10 @@ bin\Release\net8.0-windows\
 
 开启点击穿透后，鼠标操作会传递给桌宠下方的窗口，此时不能直接拖拽角色。
 
-使用以下全局快捷键可以随时切换点击穿透：
+可以在“设置”窗口中点击快捷键输入框，然后按下自定义组合键来切换点击穿透。输入框会实时显示按住的按键，全部松开后才确认组合键；如果组合键已被占用，界面会提示不可用并禁用保存。默认不注册全局快捷键：
 
 ```text
-Ctrl + Alt + P
+无快捷键
 ```
 
 也可以通过托盘菜单关闭点击穿透。如果快捷键注册失败，程序会提示错误并写入日志。
@@ -146,6 +149,7 @@ Ctrl + Alt + P
   "IsVisible": true,
   "IsPaused": false,
   "ClickThrough": false,
+  "Hotkey": "None",
   "Scale": "Auto",
   "Left": 1486,
   "Top": 434
@@ -184,6 +188,7 @@ AyachiNeneDeskPet/
 │  ├─ CharacterConfig.cs
 │  ├─ DialogueConfig.cs
 │  ├─ PetAnimationConfig.cs
+│  ├─ HotkeyOptions.cs
 │  ├─ PetSettings.cs
 │  └─ PetState.cs
 ├─ Services/
@@ -202,7 +207,9 @@ AyachiNeneDeskPet/
 │  ├─ BubbleWindow.xaml
 │  ├─ BubbleWindow.xaml.cs
 │  ├─ MainWindow.xaml
-│  └─ MainWindow.xaml.cs
+│  ├─ MainWindow.xaml.cs
+│  ├─ SettingsWindow.xaml
+│  └─ SettingsWindow.xaml.cs
 ├─ App.xaml
 ├─ App.xaml.cs
 ├─ app.manifest
@@ -230,7 +237,7 @@ AyachiNeneDeskPet/
 003.png
 ```
 
-程序按文件名排序播放。建议所有状态使用相同画布尺寸和角色锚点，避免切换时跳动。替换后可在 `character.json` 中调整该状态的 `frameIntervalMilliseconds`、`loop` 和 `nextState`，重新启动程序即可加载新帧。当前仓库每个状态的一张 `001.png` 是可运行的占位帧。
+程序按文件名排序播放。建议所有状态使用相同画布尺寸和角色锚点，避免切换时跳动。替换后可在 `character.json` 中调整该状态的 `frameIntervalMilliseconds`、`loop` 和 `nextState`，重新启动程序即可加载新帧。当前 `idle` 和 `blink` 已接入各 70 帧、30 FPS 的动画；`touch`、`angry`、`drag`、`sleep`、`wake` 仍使用单张占位帧。
 
 ## 提交前检查
 

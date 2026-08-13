@@ -1,0 +1,308 @@
+{
+  "canvas_size": [
+    1024,
+    1024
+  ],
+  "layers": [
+    {
+      "order": 0,
+      "psd_name": "back hair",
+      "file": "01_back_hair.png",
+      "bbox": [
+        281,
+        42,
+        762,
+        615
+      ],
+      "size": [
+        481,
+        573
+      ]
+    },
+    {
+      "order": 1,
+      "psd_name": "legwear",
+      "file": "02_legwear.png",
+      "bbox": [
+        429,
+        538,
+        593,
+        935
+      ],
+      "size": [
+        164,
+        397
+      ]
+    },
+    {
+      "order": 2,
+      "psd_name": "handwear-r",
+      "file": "03_handwear-r.png",
+      "bbox": [
+        357,
+        339,
+        481,
+        564
+      ],
+      "size": [
+        124,
+        225
+      ]
+    },
+    {
+      "order": 3,
+      "psd_name": "handwear-l",
+      "file": "04_handwear-l.png",
+      "bbox": [
+        574,
+        340,
+        657,
+        591
+      ],
+      "size": [
+        83,
+        251
+      ]
+    },
+    {
+      "order": 4,
+      "psd_name": "neck",
+      "file": "05_neck.png",
+      "bbox": [
+        510,
+        279,
+        553,
+        330
+      ],
+      "size": [
+        43,
+        51
+      ]
+    },
+    {
+      "order": 5,
+      "psd_name": "bottomwear",
+      "file": "06_bottomwear.png",
+      "bbox": [
+        392,
+        489,
+        627,
+        619
+      ],
+      "size": [
+        235,
+        130
+      ]
+    },
+    {
+      "order": 6,
+      "psd_name": "topwear",
+      "file": "07_topwear.png",
+      "bbox": [
+        427,
+        313,
+        599,
+        524
+      ],
+      "size": [
+        172,
+        211
+      ]
+    },
+    {
+      "order": 7,
+      "psd_name": "ears",
+      "file": "08_ears.png",
+      "bbox": [
+        592,
+        219,
+        633,
+        280
+      ],
+      "size": [
+        41,
+        61
+      ]
+    },
+    {
+      "order": 8,
+      "psd_name": "face",
+      "file": "09_face.png",
+      "bbox": [
+        414,
+        80,
+        668,
+        353
+      ],
+      "size": [
+        254,
+        273
+      ]
+    },
+    {
+      "order": 9,
+      "psd_name": "nose",
+      "file": "10_nose.png",
+      "bbox": [
+        515,
+        263,
+        668,
+        353
+      ],
+      "size": [
+        153,
+        90
+      ]
+    },
+    {
+      "order": 10,
+      "psd_name": "mouth",
+      "file": "11_mouth.png",
+      "bbox": [
+        515,
+        280,
+        527,
+        291
+      ],
+      "size": [
+        12,
+        11
+      ]
+    },
+    {
+      "order": 11,
+      "psd_name": "eyebrow-l",
+      "file": "12_eyebrow-l.png",
+      "bbox": [
+        536,
+        169,
+        594,
+        189
+      ],
+      "size": [
+        58,
+        20
+      ]
+    },
+    {
+      "order": 12,
+      "psd_name": "eyebrow-r",
+      "file": "13_eyebrow-r.png",
+      "bbox": [
+        436,
+        177,
+        476,
+        200
+      ],
+      "size": [
+        40,
+        23
+      ]
+    },
+    {
+      "order": 13,
+      "psd_name": "eyewhite-r",
+      "file": "14_eyewhite-r.png",
+      "bbox": [
+        445,
+        218,
+        493,
+        269
+      ],
+      "size": [
+        48,
+        51
+      ]
+    },
+    {
+      "order": 14,
+      "psd_name": "eyewhite-l",
+      "file": "15_eyewhite-l.png",
+      "bbox": [
+        542,
+        208,
+        595,
+        262
+      ],
+      "size": [
+        53,
+        54
+      ]
+    },
+    {
+      "order": 15,
+      "psd_name": "irides-r",
+      "file": "16_irides-r.png",
+      "bbox": [
+        454,
+        218,
+        492,
+        269
+      ],
+      "size": [
+        38,
+        51
+      ]
+    },
+    {
+      "order": 16,
+      "psd_name": "irides-l",
+      "file": "17_irides-l.png",
+      "bbox": [
+        546,
+        209,
+        588,
+        261
+      ],
+      "size": [
+        42,
+        52
+      ]
+    },
+    {
+      "order": 17,
+      "psd_name": "eyelash-r",
+      "file": "18_eyelash-r.png",
+      "bbox": [
+        434,
+        212,
+        489,
+        256
+      ],
+      "size": [
+        55,
+        44
+      ]
+    },
+    {
+      "order": 18,
+      "psd_name": "eyelash-l",
+      "file": "19_eyelash-l.png",
+      "bbox": [
+        538,
+        202,
+        605,
+        244
+      ],
+      "size": [
+        67,
+        42
+      ]
+    },
+    {
+      "order": 19,
+      "psd_name": "front hair",
+      "file": "20_front_hair.png",
+      "bbox": [
+        349,
+        22,
+        640,
+        323
+      ],
+      "size": [
+        291,
+        301
+      ]
+    }
+  ]
+}

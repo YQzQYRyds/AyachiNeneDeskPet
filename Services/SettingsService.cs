@@ -67,6 +67,7 @@ public sealed class SettingsService
                 return CreateDefaultSettings();
             }
 
+            settings.Hotkey = HotkeyOptions.Normalize(settings.Hotkey);
             settings.HasSavedPosition = true;
             return settings;
         }
@@ -91,6 +92,12 @@ public sealed class SettingsService
             if (!PetScaleOptions.IsSupported(settings.Scale))
             {
                 errorMessage = "角色缩放比例无效。";
+                return false;
+            }
+
+            if (!HotkeyOptions.IsSupported(settings.Hotkey))
+            {
+                errorMessage = "快捷键配置无效。";
                 return false;
             }
 
@@ -141,6 +148,7 @@ public sealed class SettingsService
             IsPaused = false,
             ClickThrough = false,
             Scale = PetScaleOptions.Auto,
+            Hotkey = HotkeyOptions.None,
             Left = 0,
             Top = 0,
             HasSavedPosition = false

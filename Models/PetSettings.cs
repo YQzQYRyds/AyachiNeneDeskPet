@@ -12,6 +12,8 @@ public sealed class PetSettings
 
     public string Scale { get; set; } = PetScaleOptions.Auto;
 
+    public string Hotkey { get; set; } = HotkeyOptions.None;
+
     public double Left { get; set; }
 
     public double Top { get; set; }

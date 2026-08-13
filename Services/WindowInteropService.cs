@@ -9,6 +9,8 @@ public sealed class WindowInteropService
 {
     private const int ExtendedWindowStyleIndex = -20;
     private const long TransparentExtendedStyle = 0x00000020L;
+    private const long ToolWindowExtendedStyle = 0x00000080L;
+    private const long NoActivateExtendedStyle = 0x08000000L;
     private const uint NoSize = 0x0001;
     private const uint NoMove = 0x0002;
     private const uint NoZOrder = 0x0004;
@@ -69,6 +71,44 @@ public sealed class WindowInteropService
         {
             int setPositionError = Marshal.GetLastWin32Error();
             errorMessage = new Win32Exception(setPositionError).Message;
+            return false;
+        }
+
+        errorMessage = null;
+        return true;
+    }
+
+    public bool TryConfigureNonActivatingToolWindow(
+        Window window,
+        out string? errorMessage)
+    {
+        nint handle = new WindowInteropHelper(window).Handle;
+        if (handle == nint.Zero)
+        {
+            errorMessage = "尚未创建窗口句柄。";
+            return false;
+        }
+
+        nint currentStyle = GetWindowLongPointer(handle, ExtendedWindowStyleIndex);
+        int getStyleError = Marshal.GetLastWin32Error();
+        if (currentStyle == nint.Zero && getStyleError != 0)
+        {
+            errorMessage = new Win32Exception(getStyleError).Message;
+            return false;
+        }
+
+        long updatedStyle = currentStyle.ToInt64()
+                            | ToolWindowExtendedStyle
+                            | NoActivateExtendedStyle;
+        Marshal.SetLastPInvokeError(0);
+        nint previousStyle = SetWindowLongPointer(
+            handle,
+            ExtendedWindowStyleIndex,
+            new nint(updatedStyle));
+        int setStyleError = Marshal.GetLastWin32Error();
+        if (previousStyle == nint.Zero && setStyleError != 0)
+        {
+            errorMessage = new Win32Exception(setStyleError).Message;
             return false;
         }
 

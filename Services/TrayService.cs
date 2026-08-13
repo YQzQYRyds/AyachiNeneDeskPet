@@ -71,6 +71,11 @@ public sealed class TrayService : IDisposable
         menu.Items.Add(new ToolStripSeparator());
         AddMenuItem(
             menu,
+            "设置",
+            (_, _) => SettingsRequested?.Invoke(this, EventArgs.Empty));
+        menu.Items.Add(new ToolStripSeparator());
+        AddMenuItem(
+            menu,
             "恢复默认位置",
             (_, _) => RestoreDefaultPositionRequested?.Invoke(this, EventArgs.Empty));
         menu.Items.Add(new ToolStripSeparator());
@@ -104,6 +109,8 @@ public sealed class TrayService : IDisposable
     public event EventHandler? RestoreDefaultPositionRequested;
 
     public event EventHandler<string>? ScaleRequested;
+
+    public event EventHandler? SettingsRequested;
 
     public event EventHandler? ExitRequested;
 

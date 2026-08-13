@@ -1,0 +1,345 @@
+{
+  "canvas_size": [
+    1024,
+    1024
+  ],
+  "layer_count": 21,
+  "layers": [
+    {
+      "order": 1,
+      "psd_name": "back hair",
+      "png": "Layers/01_back_hair.png",
+      "bbox": [
+        281,
+        43,
+        762,
+        630
+      ],
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "nonzero_alpha_pixels": 1
+    },
+    {
+      "order": 2,
+      "psd_name": "legwear",
+      "png": "Layers/02_legwear.png",
+      "bbox": [
+        428,
+        539,
+        591,
+        917
+      ],
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "nonzero_alpha_pixels": 1
+    },
+    {
+      "order": 3,
+      "psd_name": "handwear-r",
+      "png": "Layers/03_handwear-r.png",
+      "bbox": [
+        357,
+        337,
+        486,
+        569
+      ],
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "nonzero_alpha_pixels": 1
+    },
+    {
+      "order": 4,
+      "psd_name": "footwear",
+      "png": "Layers/04_footwear.png",
+      "bbox": [
+        482,
+        856,
+        570,
+        967
+      ],
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "nonzero_alpha_pixels": 1
+    },
+    {
+      "order": 5,
+      "psd_name": "handwear-l",
+      "png": "Layers/05_handwear-l.png",
+      "bbox": [
+        573,
+        337,
+        657,
+        591
+      ],
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "nonzero_alpha_pixels": 1
+    },
+    {
+      "order": 6,
+      "psd_name": "neck",
+      "png": "Layers/06_neck.png",
+      "bbox": [
+        508,
+        283,
+        551,
+        334
+      ],
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "nonzero_alpha_pixels": 1
+    },
+    {
+      "order": 7,
+      "psd_name": "bottomwear",
+      "png": "Layers/07_bottomwear.png",
+      "bbox": [
+        393,
+        490,
+        627,
+        619
+      ],
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "nonzero_alpha_pixels": 1
+    },
+    {
+      "order": 8,
+      "psd_name": "topwear",
+      "png": "Layers/08_topwear.png",
+      "bbox": [
+        427,
+        313,
+        599,
+        524
+      ],
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "nonzero_alpha_pixels": 1
+    },
+    {
+      "order": 9,
+      "psd_name": "eyebrow-l",
+      "png": "Layers/09_eyebrow-l.png",
+      "bbox": [
+        536,
+        169,
+        591,
+        187
+      ],
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "nonzero_alpha_pixels": 1
+    },
+    {
+      "order": 10,
+      "psd_name": "eyebrow-r",
+      "png": "Layers/10_eyebrow-r.png",
+      "bbox": [
+        436,
+        177,
+        475,
+        200
+      ],
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "nonzero_alpha_pixels": 1
+    },
+    {
+      "order": 11,
+      "psd_name": "ears",
+      "png": "Layers/11_ears.png",
+      "bbox": [
+        595,
+        222,
+        633,
+        277
+      ],
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "nonzero_alpha_pixels": 1
+    },
+    {
+      "order": 12,
+      "psd_name": "face",
+      "png": "Layers/12_face.png",
+      "bbox": [
+        416,
+        84,
+        672,
+        355
+      ],
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "nonzero_alpha_pixels": 1
+    },
+    {
+      "order": 13,
+      "psd_name": "nose",
+      "png": "Layers/13_nose.png",
+      "bbox": [
+        514,
+        264,
+        517,
+        267
+      ],
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "nonzero_alpha_pixels": 1
+    },
+    {
+      "order": 14,
+      "psd_name": "mouth",
+      "png": "Layers/14_mouth.png",
+      "bbox": [
+        516,
+        281,
+        527,
+        292
+      ],
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "nonzero_alpha_pixels": 1
+    },
+    {
+      "order": 15,
+      "psd_name": "eyewhite-r",
+      "png": "Layers/15_eyewhite-r.png",
+      "bbox": [
+        445,
+        217,
+        494,
+        269
+      ],
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "nonzero_alpha_pixels": 1
+    },
+    {
+      "order": 16,
+      "psd_name": "eyewhite-l",
+      "png": "Layers/16_eyewhite-l.png",
+      "bbox": [
+        542,
+        208,
+        595,
+        262
+      ],
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "nonzero_alpha_pixels": 1
+    },
+    {
+      "order": 17,
+      "psd_name": "irides-r",
+      "png": "Layers/17_irides-r.png",
+      "bbox": [
+        453,
+        218,
+        492,
+        269
+      ],
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "nonzero_alpha_pixels": 1
+    },
+    {
+      "order": 18,
+      "psd_name": "irides-l",
+      "png": "Layers/18_irides-l.png",
+      "bbox": [
+        546,
+        210,
+        588,
+        262
+      ],
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "nonzero_alpha_pixels": 1
+    },
+    {
+      "order": 19,
+      "psd_name": "eyelash-r",
+      "png": "Layers/19_eyelash-r.png",
+      "bbox": [
+        434,
+        211,
+        488,
+        256
+      ],
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "nonzero_alpha_pixels": 1
+    },
+    {
+      "order": 20,
+      "psd_name": "eyelash-l",
+      "png": "Layers/20_eyelash-l.png",
+      "bbox": [
+        537,
+        198,
+        604,
+        244
+      ],
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "nonzero_alpha_pixels": 1
+    },
+    {
+      "order": 21,
+      "psd_name": "front hair",
+      "png": "Layers/21_front_hair.png",
+      "bbox": [
+        349,
+        22,
+        640,
+        323
+      ],
+      "canvas_size": [
+        1024,
+        1024
+      ],
+      "nonzero_alpha_pixels": 1
+    }
+  ]
+}
